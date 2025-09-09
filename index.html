@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S Shobana | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: purple;
+      color: white;
+    }
+
+    header {
+      background: darkviolet;
+      color: #fff;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%; /* Circle */
+      border: 3px solid white;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .skills {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+
+    .skill {
+      text-align: center;
+    }
+
+    .skill img {
+      width: 80px;
+      height: 80px;
+      display: block;
+      margin: 0 auto 10px;
+      border-radius: 50%; /* Circle icons */
+      object-fit: cover;
+      border: 2px solid white;
+      background: white;
+      padding: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: darkviolet;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <h1>My Portfolio</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <!-- Your profile picture -->
+    <img src="https://i.ibb.co/WvYvfjLb/IMG-20250906-194111.jpg" alt="S Shobana" class="profile-pic">
+    <h2>Hello, I'm <span>S Shobana</span></h2>
+    <p>BCA Student | Aspiring Web Developer</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I have done my schooling in St. Joseph's Girls Higher Secondary School, Arni.  
+      I am currently studying BCA 2nd year in Arcot Sri Mahalakshmi Women's College.
+    </p>
+    <p><b>Hobbies:</b> Dancing 💃</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Python">
+        <p>Python</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png" alt="C++">
+        <p>C++</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML">
+        <p>HTML</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS">
+        <p>CSS</p>
+      </div>
+      <div class="skill">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919828.png" alt="JavaScript">
+        <p>JavaScript</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:lovelyshobana24@gmail.com" style="color:yellow;">lovelyshobana24@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 S Shobana. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
